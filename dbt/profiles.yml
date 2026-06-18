@@ -1,0 +1,10 @@
+aml_platform:
+  target: dev
+  outputs:
+    dev:
+      type: bigquery
+      method: oauth          # uses gcloud application-default credentials
+      project: project-40017bb9-a46b-4689-872
+      dataset: aml_platform
+      location: US
+      threads: 4

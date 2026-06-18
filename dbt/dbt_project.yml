@@ -1,0 +1,10 @@
+name: 'aml_platform'
+version: '1.0'
+config-version: 2
+profile: 'aml_platform'
+
+model-paths: ["models"]
+
+models:
+  aml_platform:
+    +materialized: view

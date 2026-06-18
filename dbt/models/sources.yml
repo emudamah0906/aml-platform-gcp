@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: aml_raw
+    project: project-40017bb9-a46b-4689-872
+    dataset: aml_platform
+    tables:
+      - name: raw_transactions
+      - name: ofac_watchlist
+      - name: high_risk_countries

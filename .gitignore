@@ -1,0 +1,24 @@
+# Python / venvs
+.venv/
+.venv-dbt/
+__pycache__/
+*.pyc
+
+# Generated / large data (reproduce with data/build_data.py)
+*.jsonl
+*.csv
+
+# dbt artifacts
+dbt/target/
+dbt/logs/
+dbt/.user.yml
+dbt/dbt_packages/
+
+# Airflow / logs / OS
+airflow_home/
+*.log
+.DS_Store
+
+# creds
+*-key.json
+application_default_credentials.json
